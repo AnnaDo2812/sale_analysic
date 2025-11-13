@@ -1,0 +1,160 @@
+2025-11-11 16:40:09,782 - INFO - ======================================================================
+2025-11-11 16:40:09,782 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:40:09,782 - INFO - ======================================================================
+2025-11-11 16:40:09,782 - INFO - Loading data from final_dataset.csv
+2025-11-11 16:40:09,785 - ERROR - Error loading data: [Errno 2] No such file or directory: 'final_dataset.csv'
+2025-11-11 16:40:29,042 - INFO - ======================================================================
+2025-11-11 16:40:29,042 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:40:29,042 - INFO - ======================================================================
+2025-11-11 16:40:29,044 - INFO - Loading data from datainal_dataset.csv
+2025-11-11 16:40:29,045 - ERROR - Error loading data: [Errno 22] Invalid argument: 'data\x0cinal_dataset.csv'
+2025-11-11 16:41:20,107 - INFO - ======================================================================
+2025-11-11 16:41:20,107 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:41:20,108 - INFO - ======================================================================
+2025-11-11 16:41:20,108 - INFO - Loading data from data\final_dataset.csv
+2025-11-11 16:41:20,109 - ERROR - Error loading data: [Errno 2] No such file or directory: 'data\\final_dataset.csv'
+2025-11-11 16:41:34,683 - INFO - ======================================================================
+2025-11-11 16:41:34,684 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:41:34,684 - INFO - ======================================================================
+2025-11-11 16:41:34,684 - INFO - Loading data from F:\ki_VII\DBM302m\Sales_Analysic\data\final_dataset.csv
+2025-11-11 16:41:34,759 - INFO - Columns: ['Order ID', 'Customer Name', 'Category', 'Sub Category', 'City', 'Order Date', 'Region', 'Sales', 'Discount', 'Profit', 'State']
+2025-11-11 16:41:34,765 - INFO - Date range: 2015-01-03 to 2019-02-09
+2025-11-11 16:41:34,780 - INFO - Missing values:
+Order ID         0
+Customer Name    0
+Category         0
+Sub Category     0
+City             0
+Order Date       0
+Region           0
+Sales            0
+Discount         0
+Profit           0
+State            0
+dtype: int64
+2025-11-11 16:41:34,781 - INFO - Cleaning data...
+2025-11-11 16:41:34,788 - INFO - Removed 0 duplicate orders
+2025-11-11 16:44:02,318 - INFO - ======================================================================
+2025-11-11 16:44:02,319 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:44:02,319 - INFO - ======================================================================
+2025-11-11 16:44:02,320 - INFO - Loading data from F:\ki_VII\DBM302m\Sales_Analysic\data\final_dataset.csv
+2025-11-11 16:44:02,395 - INFO - Columns: ['Order ID', 'Customer Name', 'Category', 'Sub Category', 'City', 'Order Date', 'Region', 'Sales', 'Discount', 'Profit', 'State']
+2025-11-11 16:44:02,400 - INFO - Date range: 2015-01-03 to 2019-02-09
+2025-11-11 16:44:02,408 - INFO - Missing values:
+Order ID         0
+Customer Name    0
+Category         0
+Sub Category     0
+City             0
+Order Date       0
+Region           0
+Sales            0
+Discount         0
+Profit           0
+State            0
+dtype: int64
+2025-11-11 16:44:02,409 - INFO - Cleaning data...
+2025-11-11 16:44:02,415 - INFO - Removed 0 duplicate orders
+2025-11-11 16:45:24,988 - INFO - ======================================================================
+2025-11-11 16:45:24,988 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:45:24,989 - INFO - ======================================================================
+2025-11-11 16:45:24,989 - INFO - Loading data from F:\ki_VII\DBM302m\Sales_Analysic\data\final_dataset.csv
+2025-11-11 16:45:25,028 - INFO - Columns: ['Order ID', 'Customer Name', 'Category', 'Sub Category', 'City', 'Order Date', 'Region', 'Sales', 'Discount', 'Profit', 'State']
+2025-11-11 16:45:25,032 - INFO - Date range: 2015-01-03 to 2019-02-09
+2025-11-11 16:45:25,040 - INFO - Missing values:
+Order ID         0
+Customer Name    0
+Category         0
+Sub Category     0
+City             0
+Order Date       0
+Region           0
+Sales            0
+Discount         0
+Profit           0
+State            0
+dtype: int64
+2025-11-11 16:45:25,042 - INFO - Cleaning data...
+2025-11-11 16:45:25,045 - INFO - Removed 0 duplicate orders
+2025-11-11 16:47:17,905 - INFO - ======================================================================
+2025-11-11 16:47:17,906 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:47:17,906 - INFO - ======================================================================
+2025-11-11 16:47:17,906 - INFO - Loading data from F:\ki_VII\DBM302m\Sales_Analysic\data\final_dataset.csv
+2025-11-11 16:47:17,937 - INFO - Columns: ['Order ID', 'Customer Name', 'Category', 'Sub Category', 'City', 'Order Date', 'Region', 'Sales', 'Discount', 'Profit', 'State']
+2025-11-11 16:47:17,938 - INFO - Date range: 2015-01-03 to 2019-02-09
+2025-11-11 16:47:17,941 - INFO - Missing values:
+Order ID         0
+Customer Name    0
+Category         0
+Sub Category     0
+City             0
+Order Date       0
+Region           0
+Sales            0
+Discount         0
+Profit           0
+State            0
+dtype: int64
+2025-11-11 16:47:17,941 - INFO - Cleaning data...
+2025-11-11 16:47:17,942 - INFO - Removed 0 duplicate orders
+2025-11-11 16:47:17,971 - WARNING - 3800 invalid 'Order Date' values found and set to NaT.
+2025-11-11 16:47:17,980 - INFO - Splitting data by year...
+2025-11-11 16:47:17,985 - INFO - Found years: [np.float64(2015.0), np.float64(2016.0), np.float64(2017.0), np.float64(2018.0), np.float64(nan), np.float64(2019.0)]
+2025-11-11 16:47:18,072 - INFO - Splitting data by quarter...
+2025-11-11 16:47:18,253 - INFO - Splitting data by month...
+2025-11-11 16:49:02,857 - INFO - ======================================================================
+2025-11-11 16:49:02,858 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:49:02,858 - INFO - ======================================================================
+2025-11-11 16:49:02,858 - INFO - Loading data from F:\ki_VII\DBM302m\Sales_Analysic\data\final_dataset.csv
+2025-11-11 16:49:02,885 - INFO - Columns: ['Order ID', 'Customer Name', 'Category', 'Sub Category', 'City', 'Order Date', 'Region', 'Sales', 'Discount', 'Profit', 'State']
+2025-11-11 16:49:02,887 - INFO - Date range: 2015-01-03 to 2019-02-09
+2025-11-11 16:49:02,890 - INFO - Missing values:
+Order ID         0
+Customer Name    0
+Category         0
+Sub Category     0
+City             0
+Order Date       0
+Region           0
+Sales            0
+Discount         0
+Profit           0
+State            0
+dtype: int64
+2025-11-11 16:49:02,891 - INFO - Cleaning data...
+2025-11-11 16:49:02,892 - INFO - Removed 0 duplicate orders
+2025-11-11 16:49:02,910 - WARNING - 3800 invalid 'Order Date' values found and set to NaT.
+2025-11-11 16:49:02,919 - INFO - Splitting data by year...
+2025-11-11 16:49:02,922 - INFO - Found years: [np.float64(2015.0), np.float64(2016.0), np.float64(2017.0), np.float64(2018.0), np.float64(nan), np.float64(2019.0)]
+2025-11-11 16:49:03,002 - INFO - Splitting data by quarter...
+2025-11-11 16:49:03,160 - INFO - Splitting data by month...
+2025-11-11 16:49:03,710 - INFO - Generating summary report...
+2025-11-11 16:53:28,581 - INFO - ======================================================================
+2025-11-11 16:53:28,581 - INFO - STARTING DATA SPLITTING PROCESS
+2025-11-11 16:53:28,581 - INFO - ======================================================================
+2025-11-11 16:53:28,583 - INFO - Loading data from F:\ki_VII\DBM302m\Sales_Analysic\data\final_dataset.csv
+2025-11-11 16:53:28,624 - INFO - Columns: ['Order ID', 'Customer Name', 'Category', 'Sub Category', 'City', 'Order Date', 'Region', 'Sales', 'Discount', 'Profit', 'State']
+2025-11-11 16:53:28,627 - INFO - Date range: 2015-01-03 to 2019-02-09
+2025-11-11 16:53:28,632 - INFO - Missing values:
+Order ID         0
+Customer Name    0
+Category         0
+Sub Category     0
+City             0
+Order Date       0
+Region           0
+Sales            0
+Discount         0
+Profit           0
+State            0
+dtype: int64
+2025-11-11 16:53:28,633 - INFO - Cleaning data...
+2025-11-11 16:53:28,641 - INFO - Removed 0 duplicate orders
+2025-11-11 16:53:28,688 - WARNING - 3800 invalid 'Order Date' values found and set to NaT.
+2025-11-11 16:53:28,696 - INFO - Splitting data by year...
+2025-11-11 16:53:28,698 - INFO - Found years: [np.float64(2015.0), np.float64(2016.0), np.float64(2017.0), np.float64(2018.0), np.float64(nan), np.float64(2019.0)]
+2025-11-11 16:53:28,815 - INFO - Splitting data by quarter...
+2025-11-11 16:53:29,071 - INFO - Splitting data by month...
+2025-11-11 16:53:29,933 - INFO - Generating summary report...
+2025-11-11 16:53:29,967 - INFO - ======================================================================
+2025-11-11 16:53:29,974 - INFO - ======================================================================

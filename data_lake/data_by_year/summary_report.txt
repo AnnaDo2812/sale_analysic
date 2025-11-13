@@ -1,0 +1,47 @@
+======================================================================
+DATA SPLITTING SUMMARY REPORT
+======================================================================
+
+Source File: F:\ki_VII\DBM302m\Sales_Analysic\data\final_dataset.csv
+Total Records: 9,994
+Date Range: 2015-01-02 to 2019-12-01
+
+Total Sales: ₹14,956,982.00
+Total Profit: ₹3,747,121.20
+Profit Margin: 25.05%
+
+----------------------------------------------------------------------
+BREAKDOWN BY YEAR
+----------------------------------------------------------------------
+
+2015.0:
+  Orders: 807
+  Sales: ₹1,200,655.00
+  Profit: ₹296,603.58
+  Unique Customers: 50
+
+2016.0:
+  Orders: 826
+  Sales: ₹1,236,970.00
+  Profit: ₹312,507.17
+  Unique Customers: 50
+
+2017.0:
+  Orders: 1,087
+  Sales: ₹1,611,269.00
+  Profit: ₹392,920.64
+  Unique Customers: 50
+
+2018.0:
+  Orders: 1,422
+  Sales: ₹2,146,497.00
+  Profit: ₹538,260.80
+  Unique Customers: 50
+
+2019.0:
+  Orders: 2,052
+  Sales: ₹3,060,919.00
+  Profit: ₹774,390.20
+  Unique Customers: 50
+
+======================================================================

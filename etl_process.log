@@ -1,0 +1,74 @@
+2025-11-05 12:24:10,713 - INFO - Database connection established
+2025-11-05 12:24:27,533 - INFO - Database connection established
+2025-11-05 12:24:54,888 - INFO - Database connection established
+2025-11-05 12:35:35,430 - INFO - Database connection established
+2025-11-05 12:35:35,431 - INFO - ==================================================
+2025-11-05 12:35:35,432 - INFO - Starting Full ETL Process
+2025-11-05 12:35:35,432 - INFO - ==================================================
+2025-11-05 12:35:35,432 - INFO - Extracting data from sales_data.csv
+2025-11-05 12:35:35,435 - ERROR - Error extracting data: [Errno 2] No such file or directory: 'sales_data.csv'
+2025-11-05 12:35:35,435 - ERROR - ETL Process Failed: [Errno 2] No such file or directory: 'sales_data.csv'
+2025-11-05 12:36:03,813 - INFO - Database connection established
+2025-11-05 12:36:03,813 - INFO - ==================================================
+2025-11-05 12:36:03,813 - INFO - Starting Full ETL Process
+2025-11-05 12:36:03,813 - INFO - ==================================================
+2025-11-05 12:36:03,813 - INFO - Extracting data from data\Supermart Grocery Sales - Retail Analytics Dataset.csv
+2025-11-05 12:36:03,999 - INFO - Extracted 9994 rows
+2025-11-05 12:36:04,000 - INFO - Starting data transformation
+2025-11-05 12:36:04,013 - ERROR - Error transforming data: time data "4/15/2018" doesn't match format "%d-%m-%Y", at position 4. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-05 12:36:04,015 - ERROR - ETL Process Failed: time data "4/15/2018" doesn't match format "%d-%m-%Y", at position 4. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+2025-11-05 12:37:25,097 - INFO - Database connection established
+2025-11-05 12:37:25,098 - INFO - ==================================================
+2025-11-05 12:37:25,098 - INFO - Starting Full ETL Process
+2025-11-05 12:37:25,099 - INFO - ==================================================
+2025-11-05 12:37:25,099 - INFO - Extracting data from data\Supermart Grocery Sales - Retail Analytics Dataset.csv
+2025-11-05 12:37:25,158 - INFO - Extracted 9994 rows
+2025-11-05 12:37:25,159 - INFO - Starting data transformation
+2025-11-05 12:37:25,227 - INFO - Data transformation completed
+2025-11-05 12:37:25,228 - INFO - Loading dimension tables
+2025-11-05 12:37:25,403 - ERROR - Error loading dimensions: 'cryptography' package is required for sha256_password or caching_sha2_password auth methods
+2025-11-05 12:37:25,403 - ERROR - ETL Process Failed: 'cryptography' package is required for sha256_password or caching_sha2_password auth methods
+2025-11-05 12:38:33,793 - INFO - Database connection established
+2025-11-05 12:38:33,794 - INFO - ==================================================
+2025-11-05 12:38:33,794 - INFO - Starting Full ETL Process
+2025-11-05 12:38:33,795 - INFO - ==================================================
+2025-11-05 12:38:33,795 - INFO - Extracting data from data\Supermart Grocery Sales - Retail Analytics Dataset.csv
+2025-11-05 12:38:33,844 - INFO - Extracted 9994 rows
+2025-11-05 12:38:33,845 - INFO - Starting data transformation
+2025-11-05 12:38:33,928 - INFO - Data transformation completed
+2025-11-05 12:38:33,929 - INFO - Loading dimension tables
+2025-11-05 12:38:34,063 - ERROR - Error loading dimensions: (pymysql.err.OperationalError) (1045, "Access denied for user 'username'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-05 12:38:34,066 - ERROR - ETL Process Failed: (pymysql.err.OperationalError) (1045, "Access denied for user 'username'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-05 12:45:00,503 - INFO - Database connection established
+2025-11-05 12:45:00,503 - INFO - ==================================================
+2025-11-05 12:45:00,503 - INFO - Starting Full ETL Process
+2025-11-05 12:45:00,504 - INFO - ==================================================
+2025-11-05 12:45:00,504 - INFO - Extracting data from data\Supermart Grocery Sales - Retail Analytics Dataset.csv
+2025-11-05 12:45:00,569 - INFO - Extracted 9994 rows
+2025-11-05 12:45:00,569 - INFO - Starting data transformation
+2025-11-05 12:45:00,649 - INFO - Data transformation completed
+2025-11-05 12:45:00,649 - INFO - Loading dimension tables
+2025-11-05 12:45:03,937 - INFO - Loaded 4132 customers
+2025-11-05 12:45:03,985 - INFO - Loaded 23 products
+2025-11-05 12:45:04,010 - INFO - Loaded 5 regions
+2025-11-05 12:45:04,010 - INFO - Loading fact table
+2025-11-05 12:45:04,649 - ERROR - Error loading facts: (pymysql.err.IntegrityError) (1452, 'Cannot add or update a child row: a foreign key constraint fails (`sales_analytics`.`fact_sales`, CONSTRAINT `fact_sales_ibfk_1` FOREIGN KEY (`order_date_key`) REFERENCES `dim_date` (`date_key`))')
+[SQL: INSERT INTO fact_sales (order_id, order_date_key, customer_key, product_key, region_key, sales_amount, discount_amount, profit_amount, cost_amount, discount_percent, quantity) VALUES (%(order_id)s, %(order_date_key)s, %(customer_key)s, %(product_key)s, %(region_key)s, %(sales_amount)s, %(discount_amount)s, %(profit_amount)s, %(cost_amount)s, %(discount_percent)s, %(quantity)s)]
+[parameters: [{'order_id': 'OD1', 'order_date_key': 20171108.0, 'customer_key': 1, 'product_key': 1, 'region_key': 1, 'sales_amount': 1254, 'discount_amount': 0.12, 'profit_amount': 401.28, 'cost_amount': 852.72, 'discount_percent': 9.569377990430622e-05, 'quantity': 1}, {'order_id': 'OD2', 'order_date_key': 20171108.0, 'customer_key': 2, 'product_key': 2, 'region_key': 2, 'sales_amount': 749, 'discount_amount': 0.18, 'profit_amount': 149.8, 'cost_amount': 599.2, 'discount_percent': 0.00024032042723631507, 'quantity': 1}, {'order_id': 'OD3', 'order_date_key': 20170612.0, 'customer_key': 3, 'product_key': 3, 'region_key': 3, 'sales_amount': 2360, 'discount_amount': 0.21, 'profit_amount': 165.2, 'cost_amount': 2194.8, 'discount_percent': 8.898305084745762e-05, 'quantity': 1}, {'order_id': 'OD4', 'order_date_key': 20161011.0, 'customer_key': 4, 'product_key': 4, 'region_key': 2, 'sales_amount': 896, 'discount_amount': 0.25, 'profit_amount': 89.6, 'cost_amount': 806.4, 'discount_percent': 0.00027901785714285713, 'quantity': 1}, {'order_id': 'OD5', 'order_date_key': 20161011.0, 'customer_key': 5, 'product_key': 5, 'region_key': 2, 'sales_amount': 2355, 'discount_amount': 0.26, 'profit_amount': 918.45, 'cost_amount': 1436.55, 'discount_percent': 0.00011040339702760085, 'quantity': 1}, {'order_id': 'OD6', 'order_date_key': 20150609.0, 'customer_key': 6, 'product_key': 5, 'region_key': 3, 'sales_amount': 2305, 'discount_amount': 0.26, 'profit_amount': 322.7, 'cost_amount': 1982.3, 'discount_percent': 0.00011279826464208243, 'quantity': 1}, {'order_id': 'OD7', 'order_date_key': 20150609.0, 'customer_key': 7, 'product_key': 4, 'region_key': 3, 'sales_amount': 826, 'discount_amount': 0.33, 'profit_amount': 346.92, 'cost_amount': 479.08, 'discount_percent': 0.0003995157384987894, 'quantity': 1}, {'order_id': 'OD8', 'order_date_key': 20150609.0, 'customer_key': 8, 'product_key': 6, 'region_key': 3, 'sales_amount': 1847, 'discount_amount': 0.32, 'profit_amount': 147.76, 'cost_amount': 1699.24, 'discount_percent': 0.00017325392528424473, 'quantity': 1}  ... displaying 10 of 9994 total bound parameter sets ...  {'order_id': 'OD9993', 'order_date_key': None, 'customer_key': 14, 'product_key': 21, 'region_key': 3, 'sales_amount': 1659, 'discount_amount': 0.15, 'profit_amount': 597.24, 'cost_amount': 1061.76, 'discount_percent': 9.041591320072333e-05, 'quantity': 1}, {'order_id': 'OD9994', 'order_date_key': None, 'customer_key': 11, 'product_key': 3, 'region_key': 3, 'sales_amount': 1034, 'discount_amount': 0.28, 'profit_amount': 165.44, 'cost_amount': 868.56, 'discount_percent': 0.0002707930367504836, 'quantity': 1}]]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-11-05 12:45:04,653 - ERROR - ETL Process Failed: (pymysql.err.IntegrityError) (1452, 'Cannot add or update a child row: a foreign key constraint fails (`sales_analytics`.`fact_sales`, CONSTRAINT `fact_sales_ibfk_1` FOREIGN KEY (`order_date_key`) REFERENCES `dim_date` (`date_key`))')
+[SQL: INSERT INTO fact_sales (order_id, order_date_key, customer_key, product_key, region_key, sales_amount, discount_amount, profit_amount, cost_amount, discount_percent, quantity) VALUES (%(order_id)s, %(order_date_key)s, %(customer_key)s, %(product_key)s, %(region_key)s, %(sales_amount)s, %(discount_amount)s, %(profit_amount)s, %(cost_amount)s, %(discount_percent)s, %(quantity)s)]
+[parameters: [{'order_id': 'OD1', 'order_date_key': 20171108.0, 'customer_key': 1, 'product_key': 1, 'region_key': 1, 'sales_amount': 1254, 'discount_amount': 0.12, 'profit_amount': 401.28, 'cost_amount': 852.72, 'discount_percent': 9.569377990430622e-05, 'quantity': 1}, {'order_id': 'OD2', 'order_date_key': 20171108.0, 'customer_key': 2, 'product_key': 2, 'region_key': 2, 'sales_amount': 749, 'discount_amount': 0.18, 'profit_amount': 149.8, 'cost_amount': 599.2, 'discount_percent': 0.00024032042723631507, 'quantity': 1}, {'order_id': 'OD3', 'order_date_key': 20170612.0, 'customer_key': 3, 'product_key': 3, 'region_key': 3, 'sales_amount': 2360, 'discount_amount': 0.21, 'profit_amount': 165.2, 'cost_amount': 2194.8, 'discount_percent': 8.898305084745762e-05, 'quantity': 1}, {'order_id': 'OD4', 'order_date_key': 20161011.0, 'customer_key': 4, 'product_key': 4, 'region_key': 2, 'sales_amount': 896, 'discount_amount': 0.25, 'profit_amount': 89.6, 'cost_amount': 806.4, 'discount_percent': 0.00027901785714285713, 'quantity': 1}, {'order_id': 'OD5', 'order_date_key': 20161011.0, 'customer_key': 5, 'product_key': 5, 'region_key': 2, 'sales_amount': 2355, 'discount_amount': 0.26, 'profit_amount': 918.45, 'cost_amount': 1436.55, 'discount_percent': 0.00011040339702760085, 'quantity': 1}, {'order_id': 'OD6', 'order_date_key': 20150609.0, 'customer_key': 6, 'product_key': 5, 'region_key': 3, 'sales_amount': 2305, 'discount_amount': 0.26, 'profit_amount': 322.7, 'cost_amount': 1982.3, 'discount_percent': 0.00011279826464208243, 'quantity': 1}, {'order_id': 'OD7', 'order_date_key': 20150609.0, 'customer_key': 7, 'product_key': 4, 'region_key': 3, 'sales_amount': 826, 'discount_amount': 0.33, 'profit_amount': 346.92, 'cost_amount': 479.08, 'discount_percent': 0.0003995157384987894, 'quantity': 1}, {'order_id': 'OD8', 'order_date_key': 20150609.0, 'customer_key': 8, 'product_key': 6, 'region_key': 3, 'sales_amount': 1847, 'discount_amount': 0.32, 'profit_amount': 147.76, 'cost_amount': 1699.24, 'discount_percent': 0.00017325392528424473, 'quantity': 1}  ... displaying 10 of 9994 total bound parameter sets ...  {'order_id': 'OD9993', 'order_date_key': None, 'customer_key': 14, 'product_key': 21, 'region_key': 3, 'sales_amount': 1659, 'discount_amount': 0.15, 'profit_amount': 597.24, 'cost_amount': 1061.76, 'discount_percent': 9.041591320072333e-05, 'quantity': 1}, {'order_id': 'OD9994', 'order_date_key': None, 'customer_key': 11, 'product_key': 3, 'region_key': 3, 'sales_amount': 1034, 'discount_amount': 0.28, 'profit_amount': 165.44, 'cost_amount': 868.56, 'discount_percent': 0.0002707930367504836, 'quantity': 1}]]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-11-06 16:09:08,497 - INFO -  Database connection test successful!
+2025-11-06 16:14:52,549 - INFO -  Database connection test successful!
+2025-11-06 16:17:56,130 - INFO -  Database connection test successful!
+2025-11-06 16:18:14,900 - INFO -  Database connection test successful!

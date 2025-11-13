@@ -1,0 +1,61 @@
+﻿Order ID,Customer,Category,Sub Category,City,Order Date,Region,Sales,Discount,Profit,State,Quarter
+OD3324,Jackson,Bakery,Breads & Buns,Salem,2015-03-01,Central,864,0.26,380.16,Tamil Nadu,1.0
+OD3091,Veronica,Oil & Masala,Masalas,Coimbatore,2015-03-02,West,1015,0.22,152.25,Tamil Nadu,1.0
+OD3100,Ravi,Oil & Masala,Masalas,Madurai,2015-03-02,West,1546,0.28,448.34,Tamil Nadu,1.0
+OD7339,Hafiz,"Eggs, Meat & Fish",Chicken,Kanyakumari,2015-03-03,East,1570,0.21,518.1,Tamil Nadu,1.0
+OD9326,Jonas,"Eggs, Meat & Fish",Mutton,Kanyakumari,2015-03-03,East,2079,0.11,457.38,Tamil Nadu,1.0
+OD7384,Verma,"Eggs, Meat & Fish",Eggs,Madurai,2015-03-03,East,2173,0.31,847.47,Tamil Nadu,1.0
+OD9345,Anu,"Eggs, Meat & Fish",Mutton,Pudukottai,2015-03-03,East,2472,0.27,914.64,Tamil Nadu,1.0
+OD6063,Shah,Fruits & Veggies,Fresh Vegetables,Tirunelveli,2015-03-03,East,1393,0.13,181.09,Tamil Nadu,1.0
+OD1957,Arutra,Beverages,Soft Drinks,Perambalur,2015-03-03,West,2413,0.28,530.86,Tamil Nadu,1.0
+OD3491,Arvind,Snacks,Chocolates,Coimbatore,2015-03-03,Central,1719,0.18,292.23,Tamil Nadu,1.0
+OD556,Yadav,"Eggs, Meat & Fish",Eggs,Pudukottai,2015-03-03,South,861,0.2,163.59,Tamil Nadu,1.0
+OD9862,Arvind,Oil & Masala,Masalas,Tirunelveli,2015-03-03,East,1289,0.11,180.46,Tamil Nadu,1.0
+OD8277,Alan,"Eggs, Meat & Fish",Eggs,Bodi,2015-03-04,West,2209,0.1,706.88,Tamil Nadu,1.0
+OD7617,Jonas,Oil & Masala,Spices,Dharmapuri,2015-03-04,West,1416,0.17,481.44,Tamil Nadu,1.0
+OD8289,Ridhesh,Fruits & Veggies,Organic Fruits,Trichy,2015-03-04,West,1900,0.23,437.0,Tamil Nadu,1.0
+OD8717,Verma,"Eggs, Meat & Fish",Mutton,Tenkasi,2015-03-05,Central,1407,0.1,337.68,Tamil Nadu,1.0
+OD3891,Arvind,Bakery,Biscuits,Virudhunagar,2015-03-05,East,994,0.18,347.9,Tamil Nadu,1.0
+OD3892,Vidya,Food Grains,Rice,Coimbatore,2015-03-05,East,558,0.11,172.98,Tamil Nadu,1.0
+OD8905,James,Food Grains,Atta & Flour,Dindigul,2015-03-06,Central,1789,0.32,178.9,Tamil Nadu,1.0
+OD1029,Veronica,Snacks,Noodles,Kanyakumari,2015-03-06,Central,2491,0.3,323.83,Tamil Nadu,1.0
+OD2042,Ravi,"Eggs, Meat & Fish",Chicken,Madurai,2015-03-06,Central,2368,0.2,663.04,Tamil Nadu,1.0
+OD1375,Amrish,Oil & Masala,Masalas,Madurai,2015-03-06,West,799,0.26,263.67,Tamil Nadu,1.0
+OD2040,Arutra,Food Grains,Dals & Pulses,Salem,2015-03-06,Central,794,0.22,277.9,Tamil Nadu,1.0
+OD202,Vidya,Bakery,Cakes,Salem,2015-03-08,West,2421,0.25,484.2,Tamil Nadu,1.0
+OD9060,Sharon,Oil & Masala,Spices,Namakkal,2015-03-08,West,2138,0.12,149.66,Tamil Nadu,1.0
+OD856,Surya,Snacks,Noodles,Perambalur,2015-03-08,East,2040,0.23,510.0,Tamil Nadu,1.0
+OD857,Harish,Food Grains,Organic Staples,Krishnagiri,2015-03-08,East,1742,0.13,487.76,Tamil Nadu,1.0
+OD858,Veronica,Food Grains,Dals & Pulses,Bodi,2015-03-08,East,1559,0.31,420.93,Tamil Nadu,1.0
+OD203,Jackson,Food Grains,Organic Staples,Ramanadhapuram,2015-03-08,West,2245,0.24,404.1,Tamil Nadu,1.0
+OD8731,Shree,Beverages,Health Drinks,Krishnagiri,2015-03-09,Central,1062,0.17,329.22,Tamil Nadu,1.0
+OD2473,Arvind,Bakery,Cakes,Karur,2015-03-09,East,1526,0.22,595.14,Tamil Nadu,1.0
+OD3311,Akash,Food Grains,Atta & Flour,Trichy,2015-03-10,Central,540,0.23,70.2,Tamil Nadu,1.0
+OD1539,Ridhesh,Beverages,Health Drinks,Dharmapuri,2015-03-10,Central,904,0.2,343.52,Tamil Nadu,1.0
+OD9456,Sheeba,"Eggs, Meat & Fish",Chicken,Tenkasi,2015-03-10,South,1378,0.3,275.6,Tamil Nadu,1.0
+OD5856,Komal,Bakery,Biscuits,Pudukottai,2015-03-10,West,853,0.25,93.83,Tamil Nadu,1.0
+OD9450,Ram,"Eggs, Meat & Fish",Chicken,Namakkal,2015-03-10,South,889,0.14,364.49,Tamil Nadu,1.0
+OD3393,Sudeep,Oil & Masala,Edible Oil & Ghee,Trichy,2015-03-10,Central,1249,0.1,199.84,Tamil Nadu,1.0
+OD3361,Malik,Bakery,Biscuits,Viluppuram,2015-03-10,Central,2282,0.3,1004.08,Tamil Nadu,1.0
+OD1226,Arvind,Snacks,Chocolates,Krishnagiri,2015-03-10,Central,2187,0.22,131.22,Tamil Nadu,1.0
+OD2481,Shah,Oil & Masala,Masalas,Cumbum,2015-03-10,East,2455,0.16,368.25,Tamil Nadu,1.0
+OD4960,Jonas,"Eggs, Meat & Fish",Chicken,Perambalur,2015-03-10,East,2042,0.18,408.4,Tamil Nadu,1.0
+OD2497,Shah,Beverages,Soft Drinks,Dindigul,2015-03-10,East,963,0.29,144.45,Tamil Nadu,1.0
+OD5865,Veronica,Fruits & Veggies,Fresh Fruits,Trichy,2015-03-10,West,797,0.11,47.82,Tamil Nadu,1.0
+OD3504,James,"Eggs, Meat & Fish",Chicken,Vellore,2015-03-10,Central,1975,0.3,651.75,Tamil Nadu,1.0
+OD3836,Shah,Bakery,Breads & Buns,Cumbum,2015-03-11,East,2101,0.17,399.19,Tamil Nadu,1.0
+OD6640,Ramesh,Oil & Masala,Masalas,Salem,2015-03-11,East,2065,0.17,351.05,Tamil Nadu,1.0
+OD1794,Amrish,Bakery,Biscuits,Karur,2015-03-11,South,2101,0.25,819.39,Tamil Nadu,1.0
+OD8083,Sundar,Snacks,Chocolates,Madurai,2015-03-11,Central,1451,0.14,188.63,Tamil Nadu,1.0
+OD5317,Ganesh,Bakery,Breads & Buns,Chennai,2015-03-11,East,632,0.22,246.48,Tamil Nadu,1.0
+OD1771,Sundar,Oil & Masala,Masalas,Salem,2015-03-11,South,1797,0.19,521.13,Tamil Nadu,1.0
+OD3908,Arvind,Oil & Masala,Masalas,Nagercoil,2015-03-11,East,1431,0.29,372.06,Tamil Nadu,1.0
+OD3837,Veena,Oil & Masala,Masalas,Salem,2015-03-11,East,688,0.27,123.84,Tamil Nadu,1.0
+OD4159,Sundar,Oil & Masala,Spices,Theni,2015-03-11,South,2236,0.33,491.92,Tamil Nadu,1.0
+OD3703,Ramesh,Snacks,Cookies,Dindigul,2015-03-11,East,588,0.11,141.12,Tamil Nadu,1.0
+OD4275,Ravi,Beverages,Soft Drinks,Dindigul,2015-03-11,South,585,0.33,210.6,Tamil Nadu,1.0
+OD8889,Veronica,Bakery,Breads & Buns,Trichy,2015-03-11,West,906,0.1,108.72,Tamil Nadu,1.0
+OD4236,Yusuf,"Eggs, Meat & Fish",Eggs,Virudhunagar,2015-03-11,South,2092,0.11,188.28,Tamil Nadu,1.0
+OD4156,Vinne,Bakery,Biscuits,Madurai,2015-03-11,South,1259,0.13,302.16,Tamil Nadu,1.0
+OD6568,Veronica,Beverages,Soft Drinks,Cumbum,2015-03-12,Central,1444,0.29,202.16,Tamil Nadu,1.0
+OD5174,Amrish,Bakery,Breads & Buns,Ramanadhapuram,2015-03-12,Central,1932,0.35,270.48,Tamil Nadu,1.0

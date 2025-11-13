@@ -1,0 +1,64 @@
+﻿Order ID,Customer,Category,Sub Category,City,Order Date,Region,Sales,Discount,Profit,State,Quarter
+OD7470,Jackson,Bakery,Cakes,Madurai,2016-07-02,South,1476,0.13,118.08,Tamil Nadu,3.0
+OD7433,Ravi,"Eggs, Meat & Fish",Mutton,Kanyakumari,2016-07-02,South,1632,0.17,669.12,Tamil Nadu,3.0
+OD9699,Adavan,Fruits & Veggies,Organic Vegetables,Dindigul,2016-07-03,East,1878,0.32,394.38,Tamil Nadu,3.0
+OD8737,Jackson,Oil & Masala,Masalas,Salem,2016-07-03,East,1148,0.19,149.24,Tamil Nadu,3.0
+OD8736,Esther,"Eggs, Meat & Fish",Fish,Ooty,2016-07-03,East,1934,0.19,367.46,Tamil Nadu,3.0
+OD9701,Esther,Bakery,Biscuits,Salem,2016-07-03,East,1799,0.22,323.82,Tamil Nadu,3.0
+OD3558,Sheeba,Snacks,Chocolates,Viluppuram,2016-07-04,Central,780,0.17,319.8,Tamil Nadu,3.0
+OD5247,Yusuf,Beverages,Health Drinks,Ramanadhapuram,2016-07-04,Central,2307,0.21,922.8,Tamil Nadu,3.0
+OD2132,Hussain,Oil & Masala,Masalas,Madurai,2016-07-04,East,951,0.11,171.18,Tamil Nadu,3.0
+OD8755,Ravi,Bakery,Cakes,Nagercoil,2016-07-04,East,916,0.31,201.52,Tamil Nadu,3.0
+OD2100,Hussain,Bakery,Breads & Buns,Ooty,2016-07-04,East,1768,0.33,654.16,Tamil Nadu,3.0
+OD3400,Ridhesh,Food Grains,Atta & Flour,Virudhunagar,2016-07-05,Central,2241,0.3,1008.45,Tamil Nadu,3.0
+OD1470,Sundar,Beverages,Health Drinks,Trichy,2016-07-05,Central,905,0.26,298.65,Tamil Nadu,3.0
+OD4039,Ramesh,Fruits & Veggies,Fresh Vegetables,Virudhunagar,2016-07-05,South,852,0.33,213.0,Tamil Nadu,3.0
+OD9323,Jonas,Oil & Masala,Edible Oil & Ghee,Dindigul,2016-07-06,East,2231,0.1,803.16,Tamil Nadu,3.0
+OD9349,Veena,Snacks,Chocolates,Pudukottai,2016-07-06,East,527,0.16,179.18,Tamil Nadu,3.0
+OD6878,Verma,Beverages,Soft Drinks,Cumbum,2016-07-06,West,2202,0.2,220.2,Tamil Nadu,3.0
+OD9373,Ram,Beverages,Health Drinks,Ramanadhapuram,2016-07-06,East,1614,0.13,322.8,Tamil Nadu,3.0
+OD3959,Rumaiza,Oil & Masala,Masalas,Coimbatore,2016-07-08,East,858,0.27,291.72,Tamil Nadu,3.0
+OD7766,Rumaiza,Bakery,Breads & Buns,Ramanadhapuram,2016-07-08,West,2325,0.15,581.25,Tamil Nadu,3.0
+OD6326,Harish,Oil & Masala,Masalas,Cumbum,2016-07-08,East,833,0.35,174.93,Tamil Nadu,3.0
+OD9639,Arutra,Oil & Masala,Masalas,Dharmapuri,2016-07-08,West,1826,0.17,219.12,Tamil Nadu,3.0
+OD1003,Malik,Bakery,Cakes,Madurai,2016-07-08,Central,817,0.12,98.04,Tamil Nadu,3.0
+OD6720,Surya,Snacks,Chocolates,Coimbatore,2016-07-08,South,1090,0.35,65.4,Tamil Nadu,3.0
+OD2016,Verma,"Eggs, Meat & Fish",Mutton,Chennai,2016-07-08,Central,1730,0.28,778.5,Tamil Nadu,3.0
+OD8025,Shah,Bakery,Biscuits,Ooty,2016-07-08,South,1777,0.2,799.65,Tamil Nadu,3.0
+OD7402,Yusuf,Fruits & Veggies,Fresh Fruits,Kanyakumari,2016-07-09,East,1799,0.12,629.65,Tamil Nadu,3.0
+OD2457,Arutra,Bakery,Breads & Buns,Krishnagiri,2016-07-09,East,1254,0.23,313.5,Tamil Nadu,3.0
+OD7389,Esther,Food Grains,Atta & Flour,Virudhunagar,2016-07-09,East,1315,0.35,433.95,Tamil Nadu,3.0
+OD7196,Sharon,Fruits & Veggies,Organic Fruits,Krishnagiri,2016-07-09,East,595,0.2,226.1,Tamil Nadu,3.0
+OD7209,Krithika,Fruits & Veggies,Fresh Fruits,Kanyakumari,2016-07-09,East,2252,0.31,157.64,Tamil Nadu,3.0
+OD9887,Hussain,"Eggs, Meat & Fish",Fish,Pudukottai,2016-07-09,East,1559,0.24,265.03,Tamil Nadu,3.0
+OD8228,Sundar,Beverages,Health Drinks,Bodi,2016-07-09,East,964,0.25,424.16,Tamil Nadu,3.0
+OD1183,Krithika,Fruits & Veggies,Organic Fruits,Perambalur,2016-07-09,East,2008,0.25,301.2,Tamil Nadu,3.0
+OD1465,Ganesh,Bakery,Cakes,Dharmapuri,2016-07-09,Central,1257,0.33,540.51,Tamil Nadu,3.0
+OD146,Malik,Oil & Masala,Edible Oil & Ghee,Coimbatore,2016-07-09,West,1551,0.13,573.87,Tamil Nadu,3.0
+OD6766,Yadav,Beverages,Soft Drinks,Krishnagiri,2016-07-09,South,510,0.22,132.6,Tamil Nadu,3.0
+OD7300,Aditi,Snacks,Cookies,Karur,2016-07-09,East,2323,0.34,696.9,Tamil Nadu,3.0
+OD8171,Adavan,Beverages,Soft Drinks,Madurai,2016-07-09,East,1126,0.22,349.06,Tamil Nadu,3.0
+OD6046,Ramesh,Beverages,Soft Drinks,Cumbum,2016-07-09,East,1822,0.25,583.04,Tamil Nadu,3.0
+OD6643,Vinne,Food Grains,Rice,Vellore,2016-07-11,East,1558,0.35,420.66,Tamil Nadu,3.0
+OD532,Roshan,"Eggs, Meat & Fish",Chicken,Coimbatore,2016-07-11,West,1245,0.2,348.6,Tamil Nadu,3.0
+OD6678,Esther,Fruits & Veggies,Organic Vegetables,Dharmapuri,2016-07-11,East,629,0.27,75.48,Tamil Nadu,3.0
+OD7301,Hussain,"Eggs, Meat & Fish",Chicken,Namakkal,2016-07-11,East,1283,0.34,282.26,Tamil Nadu,3.0
+OD5261,Amy,Oil & Masala,Masalas,Bodi,2016-07-11,Central,1623,0.31,194.76,Tamil Nadu,3.0
+OD3561,Ridhesh,Beverages,Soft Drinks,Coimbatore,2016-07-11,Central,554,0.3,216.06,Tamil Nadu,3.0
+OD1263,Hussain,Fruits & Veggies,Organic Vegetables,Bodi,2016-07-11,East,2087,0.16,166.96,Tamil Nadu,3.0
+OD3318,Aditi,Fruits & Veggies,Organic Vegetables,Coimbatore,2016-07-11,Central,1618,0.18,242.7,Tamil Nadu,3.0
+OD1553,Vinne,Fruits & Veggies,Fresh Fruits,Krishnagiri,2016-07-11,Central,581,0.35,87.15,Tamil Nadu,3.0
+OD7576,Veronica,Food Grains,Atta & Flour,Krishnagiri,2016-07-11,South,692,0.35,235.28,Tamil Nadu,3.0
+OD7585,Arutra,Fruits & Veggies,Fresh Fruits,Dharmapuri,2016-07-11,South,711,0.25,199.08,Tamil Nadu,3.0
+OD3352,Ram,"Eggs, Meat & Fish",Fish,Nagercoil,2016-07-11,Central,1494,0.22,373.5,Tamil Nadu,3.0
+OD3340,Yadav,Beverages,Health Drinks,Dindigul,2016-07-11,Central,1554,0.18,590.52,Tamil Nadu,3.0
+OD3339,Vidya,Snacks,Chocolates,Viluppuram,2016-07-11,Central,1024,0.2,368.64,Tamil Nadu,3.0
+OD2155,Esther,Oil & Masala,Masalas,Kanyakumari,2016-07-12,East,1066,0.33,319.8,Tamil Nadu,3.0
+OD564,Shree,Fruits & Veggies,Organic Fruits,Vellore,2016-07-12,West,777,0.25,186.48,Tamil Nadu,3.0
+OD2185,Verma,"Eggs, Meat & Fish",Fish,Chennai,2016-07-12,East,2253,0.33,901.2,Tamil Nadu,3.0
+OD4847,Veena,Bakery,Breads & Buns,Tenkasi,2016-07-12,East,815,0.34,154.85,Tamil Nadu,3.0
+OD540,Surya,Snacks,Chocolates,Salem,2016-07-12,South,1633,0.35,669.53,Tamil Nadu,3.0
+OD565,Akash,Beverages,Health Drinks,Virudhunagar,2016-07-12,West,2179,0.31,326.85,Tamil Nadu,3.0
+OD755,Veena,Bakery,Cakes,Perambalur,2016-07-12,West,1586,0.16,697.84,Tamil Nadu,3.0
+OD6533,Amy,"Eggs, Meat & Fish",Eggs,Chennai,2016-07-12,West,740,0.14,148.0,Tamil Nadu,3.0
+OD539,Surya,Food Grains,Rice,Theni,2016-07-12,South,2060,0.24,412.0,Tamil Nadu,3.0

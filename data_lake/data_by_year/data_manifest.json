@@ -1,0 +1,564 @@
+{
+  "created_at": "2025-11-11T16:53:29.912836",
+  "source_file": "F:\\ki_VII\\DBM302m\\Sales_Analysic\\data\\final_dataset.csv",
+  "total_rows": 9994,
+  "date_range": {
+    "start": "2015-01-02",
+    "end": "2019-12-01"
+  },
+  "yearly_files": {
+    "2015.0": {
+      "filename": "data_by_year/sales_data_2015.0.csv",
+      "rows": 807,
+      "sales": 1200655,
+      "date_range": "2015-01-02 to 2015-12-12"
+    },
+    "2016.0": {
+      "filename": "data_by_year/sales_data_2016.0.csv",
+      "rows": 826,
+      "sales": 1236970,
+      "date_range": "2016-01-03 to 2016-12-12"
+    },
+    "2017.0": {
+      "filename": "data_by_year/sales_data_2017.0.csv",
+      "rows": 1087,
+      "sales": 1611269,
+      "date_range": "2017-01-02 to 2017-12-12"
+    },
+    "2018.0": {
+      "filename": "data_by_year/sales_data_2018.0.csv",
+      "rows": 1422,
+      "sales": 2146497,
+      "date_range": "2018-01-01 to 2018-12-12"
+    },
+    "NaN": {
+      "filename": "data_by_year/sales_data_nan.csv",
+      "rows": 0,
+      "sales": 0,
+      "date_range": "NaT to NaT"
+    },
+    "2019.0": {
+      "filename": "data_by_year/sales_data_2019.0.csv",
+      "rows": 2052,
+      "sales": 3060919,
+      "date_range": "2019-01-01 to 2019-12-01"
+    }
+  },
+  "quarterly_files": [
+    {
+      "year": 2015.0,
+      "quarter": 1,
+      "filename": "data_by_year/by_quarter/sales_data_2015.0_Q1.csv",
+      "rows": 199,
+      "sales": 297094
+    },
+    {
+      "year": 2015.0,
+      "quarter": 2,
+      "filename": "data_by_year/by_quarter/sales_data_2015.0_Q2.csv",
+      "rows": 196,
+      "sales": 293510
+    },
+    {
+      "year": 2015.0,
+      "quarter": 3,
+      "filename": "data_by_year/by_quarter/sales_data_2015.0_Q3.csv",
+      "rows": 215,
+      "sales": 315380
+    },
+    {
+      "year": 2015.0,
+      "quarter": 4,
+      "filename": "data_by_year/by_quarter/sales_data_2015.0_Q4.csv",
+      "rows": 197,
+      "sales": 294671
+    },
+    {
+      "year": 2016.0,
+      "quarter": 1,
+      "filename": "data_by_year/by_quarter/sales_data_2016.0_Q1.csv",
+      "rows": 192,
+      "sales": 295508
+    },
+    {
+      "year": 2016.0,
+      "quarter": 2,
+      "filename": "data_by_year/by_quarter/sales_data_2016.0_Q2.csv",
+      "rows": 203,
+      "sales": 298795
+    },
+    {
+      "year": 2016.0,
+      "quarter": 3,
+      "filename": "data_by_year/by_quarter/sales_data_2016.0_Q3.csv",
+      "rows": 222,
+      "sales": 331133
+    },
+    {
+      "year": 2016.0,
+      "quarter": 4,
+      "filename": "data_by_year/by_quarter/sales_data_2016.0_Q4.csv",
+      "rows": 209,
+      "sales": 311534
+    },
+    {
+      "year": 2017.0,
+      "quarter": 1,
+      "filename": "data_by_year/by_quarter/sales_data_2017.0_Q1.csv",
+      "rows": 280,
+      "sales": 423235
+    },
+    {
+      "year": 2017.0,
+      "quarter": 2,
+      "filename": "data_by_year/by_quarter/sales_data_2017.0_Q2.csv",
+      "rows": 288,
+      "sales": 429557
+    },
+    {
+      "year": 2017.0,
+      "quarter": 3,
+      "filename": "data_by_year/by_quarter/sales_data_2017.0_Q3.csv",
+      "rows": 232,
+      "sales": 339804
+    },
+    {
+      "year": 2017.0,
+      "quarter": 4,
+      "filename": "data_by_year/by_quarter/sales_data_2017.0_Q4.csv",
+      "rows": 287,
+      "sales": 418673
+    },
+    {
+      "year": 2018.0,
+      "quarter": 1,
+      "filename": "data_by_year/by_quarter/sales_data_2018.0_Q1.csv",
+      "rows": 410,
+      "sales": 619795
+    },
+    {
+      "year": 2018.0,
+      "quarter": 2,
+      "filename": "data_by_year/by_quarter/sales_data_2018.0_Q2.csv",
+      "rows": 272,
+      "sales": 405919
+    },
+    {
+      "year": 2018.0,
+      "quarter": 3,
+      "filename": "data_by_year/by_quarter/sales_data_2018.0_Q3.csv",
+      "rows": 329,
+      "sales": 506188
+    },
+    {
+      "year": 2018.0,
+      "quarter": 4,
+      "filename": "data_by_year/by_quarter/sales_data_2018.0_Q4.csv",
+      "rows": 411,
+      "sales": 614595
+    },
+    {
+      "year": 2019.0,
+      "quarter": 1,
+      "filename": "data_by_year/by_quarter/sales_data_2019.0_Q1.csv",
+      "rows": 600,
+      "sales": 890333
+    },
+    {
+      "year": 2019.0,
+      "quarter": 2,
+      "filename": "data_by_year/by_quarter/sales_data_2019.0_Q2.csv",
+      "rows": 600,
+      "sales": 882435
+    },
+    {
+      "year": 2019.0,
+      "quarter": 3,
+      "filename": "data_by_year/by_quarter/sales_data_2019.0_Q3.csv",
+      "rows": 552,
+      "sales": 829042
+    },
+    {
+      "year": 2019.0,
+      "quarter": 4,
+      "filename": "data_by_year/by_quarter/sales_data_2019.0_Q4.csv",
+      "rows": 300,
+      "sales": 459109
+    }
+  ],
+  "monthly_files": [
+    {
+      "period": "2015-01",
+      "filename": "data_by_year/by_month/sales_data_2015-01.csv",
+      "rows": 73,
+      "sales": 111247
+    },
+    {
+      "period": "2015-02",
+      "filename": "data_by_year/by_month/sales_data_2015-02.csv",
+      "rows": 66,
+      "sales": 93173
+    },
+    {
+      "period": "2015-03",
+      "filename": "data_by_year/by_month/sales_data_2015-03.csv",
+      "rows": 60,
+      "sales": 92674
+    },
+    {
+      "period": "2015-04",
+      "filename": "data_by_year/by_month/sales_data_2015-04.csv",
+      "rows": 60,
+      "sales": 83513
+    },
+    {
+      "period": "2015-05",
+      "filename": "data_by_year/by_month/sales_data_2015-05.csv",
+      "rows": 76,
+      "sales": 120976
+    },
+    {
+      "period": "2015-06",
+      "filename": "data_by_year/by_month/sales_data_2015-06.csv",
+      "rows": 60,
+      "sales": 89021
+    },
+    {
+      "period": "2015-07",
+      "filename": "data_by_year/by_month/sales_data_2015-07.csv",
+      "rows": 70,
+      "sales": 96434
+    },
+    {
+      "period": "2015-08",
+      "filename": "data_by_year/by_month/sales_data_2015-08.csv",
+      "rows": 72,
+      "sales": 104794
+    },
+    {
+      "period": "2015-09",
+      "filename": "data_by_year/by_month/sales_data_2015-09.csv",
+      "rows": 73,
+      "sales": 114152
+    },
+    {
+      "period": "2015-10",
+      "filename": "data_by_year/by_month/sales_data_2015-10.csv",
+      "rows": 46,
+      "sales": 66612
+    },
+    {
+      "period": "2015-11",
+      "filename": "data_by_year/by_month/sales_data_2015-11.csv",
+      "rows": 85,
+      "sales": 130290
+    },
+    {
+      "period": "2015-12",
+      "filename": "data_by_year/by_month/sales_data_2015-12.csv",
+      "rows": 66,
+      "sales": 97769
+    },
+    {
+      "period": "2016-01",
+      "filename": "data_by_year/by_month/sales_data_2016-01.csv",
+      "rows": 62,
+      "sales": 93219
+    },
+    {
+      "period": "2016-02",
+      "filename": "data_by_year/by_month/sales_data_2016-02.csv",
+      "rows": 65,
+      "sales": 95220
+    },
+    {
+      "period": "2016-03",
+      "filename": "data_by_year/by_month/sales_data_2016-03.csv",
+      "rows": 65,
+      "sales": 107069
+    },
+    {
+      "period": "2016-04",
+      "filename": "data_by_year/by_month/sales_data_2016-04.csv",
+      "rows": 52,
+      "sales": 70433
+    },
+    {
+      "period": "2016-05",
+      "filename": "data_by_year/by_month/sales_data_2016-05.csv",
+      "rows": 84,
+      "sales": 132475
+    },
+    {
+      "period": "2016-06",
+      "filename": "data_by_year/by_month/sales_data_2016-06.csv",
+      "rows": 67,
+      "sales": 95887
+    },
+    {
+      "period": "2016-07",
+      "filename": "data_by_year/by_month/sales_data_2016-07.csv",
+      "rows": 63,
+      "sales": 88514
+    },
+    {
+      "period": "2016-08",
+      "filename": "data_by_year/by_month/sales_data_2016-08.csv",
+      "rows": 79,
+      "sales": 119474
+    },
+    {
+      "period": "2016-09",
+      "filename": "data_by_year/by_month/sales_data_2016-09.csv",
+      "rows": 80,
+      "sales": 123145
+    },
+    {
+      "period": "2016-10",
+      "filename": "data_by_year/by_month/sales_data_2016-10.csv",
+      "rows": 61,
+      "sales": 90374
+    },
+    {
+      "period": "2016-11",
+      "filename": "data_by_year/by_month/sales_data_2016-11.csv",
+      "rows": 71,
+      "sales": 105337
+    },
+    {
+      "period": "2016-12",
+      "filename": "data_by_year/by_month/sales_data_2016-12.csv",
+      "rows": 77,
+      "sales": 115823
+    },
+    {
+      "period": "2017-01",
+      "filename": "data_by_year/by_month/sales_data_2017-01.csv",
+      "rows": 97,
+      "sales": 139454
+    },
+    {
+      "period": "2017-02",
+      "filename": "data_by_year/by_month/sales_data_2017-02.csv",
+      "rows": 81,
+      "sales": 126784
+    },
+    {
+      "period": "2017-03",
+      "filename": "data_by_year/by_month/sales_data_2017-03.csv",
+      "rows": 102,
+      "sales": 156997
+    },
+    {
+      "period": "2017-04",
+      "filename": "data_by_year/by_month/sales_data_2017-04.csv",
+      "rows": 97,
+      "sales": 152100
+    },
+    {
+      "period": "2017-05",
+      "filename": "data_by_year/by_month/sales_data_2017-05.csv",
+      "rows": 117,
+      "sales": 170127
+    },
+    {
+      "period": "2017-06",
+      "filename": "data_by_year/by_month/sales_data_2017-06.csv",
+      "rows": 74,
+      "sales": 107330
+    },
+    {
+      "period": "2017-07",
+      "filename": "data_by_year/by_month/sales_data_2017-07.csv",
+      "rows": 64,
+      "sales": 92902
+    },
+    {
+      "period": "2017-08",
+      "filename": "data_by_year/by_month/sales_data_2017-08.csv",
+      "rows": 105,
+      "sales": 156139
+    },
+    {
+      "period": "2017-09",
+      "filename": "data_by_year/by_month/sales_data_2017-09.csv",
+      "rows": 63,
+      "sales": 90763
+    },
+    {
+      "period": "2017-10",
+      "filename": "data_by_year/by_month/sales_data_2017-10.csv",
+      "rows": 97,
+      "sales": 145302
+    },
+    {
+      "period": "2017-11",
+      "filename": "data_by_year/by_month/sales_data_2017-11.csv",
+      "rows": 89,
+      "sales": 121708
+    },
+    {
+      "period": "2017-12",
+      "filename": "data_by_year/by_month/sales_data_2017-12.csv",
+      "rows": 101,
+      "sales": 151663
+    },
+    {
+      "period": "2018-01",
+      "filename": "data_by_year/by_month/sales_data_2018-01.csv",
+      "rows": 105,
+      "sales": 156222
+    },
+    {
+      "period": "2018-02",
+      "filename": "data_by_year/by_month/sales_data_2018-02.csv",
+      "rows": 167,
+      "sales": 255896
+    },
+    {
+      "period": "2018-03",
+      "filename": "data_by_year/by_month/sales_data_2018-03.csv",
+      "rows": 138,
+      "sales": 207677
+    },
+    {
+      "period": "2018-04",
+      "filename": "data_by_year/by_month/sales_data_2018-04.csv",
+      "rows": 99,
+      "sales": 145295
+    },
+    {
+      "period": "2018-05",
+      "filename": "data_by_year/by_month/sales_data_2018-05.csv",
+      "rows": 89,
+      "sales": 131523
+    },
+    {
+      "period": "2018-06",
+      "filename": "data_by_year/by_month/sales_data_2018-06.csv",
+      "rows": 84,
+      "sales": 129101
+    },
+    {
+      "period": "2018-07",
+      "filename": "data_by_year/by_month/sales_data_2018-07.csv",
+      "rows": 101,
+      "sales": 152597
+    },
+    {
+      "period": "2018-08",
+      "filename": "data_by_year/by_month/sales_data_2018-08.csv",
+      "rows": 100,
+      "sales": 154785
+    },
+    {
+      "period": "2018-09",
+      "filename": "data_by_year/by_month/sales_data_2018-09.csv",
+      "rows": 128,
+      "sales": 198806
+    },
+    {
+      "period": "2018-10",
+      "filename": "data_by_year/by_month/sales_data_2018-10.csv",
+      "rows": 96,
+      "sales": 147208
+    },
+    {
+      "period": "2018-11",
+      "filename": "data_by_year/by_month/sales_data_2018-11.csv",
+      "rows": 114,
+      "sales": 176456
+    },
+    {
+      "period": "2018-12",
+      "filename": "data_by_year/by_month/sales_data_2018-12.csv",
+      "rows": 201,
+      "sales": 290931
+    },
+    {
+      "period": "NaT",
+      "filename": "data_by_year/by_month/sales_data_NaT.csv",
+      "rows": 0,
+      "sales": 0
+    },
+    {
+      "period": "2019-01",
+      "filename": "data_by_year/by_month/sales_data_2019-01.csv",
+      "rows": 200,
+      "sales": 293333
+    },
+    {
+      "period": "2019-02",
+      "filename": "data_by_year/by_month/sales_data_2019-02.csv",
+      "rows": 200,
+      "sales": 297528
+    },
+    {
+      "period": "2019-03",
+      "filename": "data_by_year/by_month/sales_data_2019-03.csv",
+      "rows": 200,
+      "sales": 299472
+    },
+    {
+      "period": "2019-04",
+      "filename": "data_by_year/by_month/sales_data_2019-04.csv",
+      "rows": 200,
+      "sales": 297556
+    },
+    {
+      "period": "2019-05",
+      "filename": "data_by_year/by_month/sales_data_2019-05.csv",
+      "rows": 200,
+      "sales": 290640
+    },
+    {
+      "period": "2019-06",
+      "filename": "data_by_year/by_month/sales_data_2019-06.csv",
+      "rows": 200,
+      "sales": 294239
+    },
+    {
+      "period": "2019-07",
+      "filename": "data_by_year/by_month/sales_data_2019-07.csv",
+      "rows": 200,
+      "sales": 288194
+    },
+    {
+      "period": "2019-08",
+      "filename": "data_by_year/by_month/sales_data_2019-08.csv",
+      "rows": 200,
+      "sales": 313703
+    },
+    {
+      "period": "2019-09",
+      "filename": "data_by_year/by_month/sales_data_2019-09.csv",
+      "rows": 152,
+      "sales": 227145
+    },
+    {
+      "period": "2019-10",
+      "filename": "data_by_year/by_month/sales_data_2019-10.csv",
+      "rows": 100,
+      "sales": 159990
+    },
+    {
+      "period": "2019-11",
+      "filename": "data_by_year/by_month/sales_data_2019-11.csv",
+      "rows": 100,
+      "sales": 158342
+    },
+    {
+      "period": "2019-12",
+      "filename": "data_by_year/by_month/sales_data_2019-12.csv",
+      "rows": 100,
+      "sales": 140777
+    }
+  ],
+  "summary": {
+    "total_years": 6,
+    "total_quarters": 20,
+    "total_months": 61,
+    "total_sales": 14956982.0,
+    "total_profit": 3747121.2
+  }
+}

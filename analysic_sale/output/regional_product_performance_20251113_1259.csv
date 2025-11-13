@@ -1,0 +1,94 @@
+﻿region,product,total_sales,total_profit,total_orders
+Central,Atta & Flour,49686.0,13036.51,36
+Central,Biscuits,54167.0,11826.99,36
+Central,Breads & Buns,54170.0,12409.49,38
+Central,Cakes,79333.0,18493.69,54
+Central,Chicken,58529.0,15196.91,38
+Central,Chocolates,94500.0,23134.31,61
+Central,Cookies,73985.0,18351.97,48
+Central,Dals & Pulses,60834.0,14607.32,39
+Central,Edible Oil & Ghee,67025.0,15582.35,48
+Central,Eggs,48311.0,10727.76,32
+Central,Fish,48256.0,11709.79,34
+Central,Fresh Fruits,58309.0,15958.29,41
+Central,Fresh Vegetables,52955.0,11593.43,39
+Central,Health Drinks,103469.0,24712.65,72
+Central,Masalas,43218.0,10769.279999999999,29
+Central,Mutton,59507.0,14187.210000000001,35
+Central,Noodles,99202.0,27478.77,71
+Central,Organic Fruits,37313.0,8248.26,24
+Central,Organic Staples,41357.0,9165.54,26
+Central,Organic Vegetables,48297.0,12319.47,35
+Central,Rice,44506.0,11372.16,28
+Central,Soft Drinks,83448.0,21062.38,61
+Central,Spices,58874.0,13485.17,41
+East,Atta & Flour,60797.0,14527.25,41
+East,Biscuits,70522.0,16103.03,46
+East,Breads & Buns,94193.0,23616.11,59
+East,Cakes,68534.0,18515.8,46
+East,Chicken,72633.0,15361.16,51
+East,Chocolates,78919.0,18780.25,53
+East,Cookies,88936.0,22778.52,66
+East,Dals & Pulses,53588.0,14036.28,36
+East,Edible Oil & Ghee,77107.0,19342.54,52
+East,Eggs,64895.0,17833.87,44
+East,Fish,72752.0,19260.24,44
+East,Fresh Fruits,73116.0,17915.32,46
+East,Fresh Vegetables,70064.0,18350.87,44
+East,Health Drinks,116700.0,26252.41,77
+East,Masalas,113603.0,28204.350000000002,76
+East,Mutton,80594.0,18180.65,54
+East,Noodles,81839.0,23067.68,51
+East,Organic Fruits,52230.0,14063.380000000001,35
+East,Organic Staples,75213.0,20387.93,50
+East,Organic Vegetables,55892.0,14452.92,38
+East,Rice,42803.0,11560.16,29
+East,Soft Drinks,115980.0,28035.63,76
+East,Spices,74353.0,19822.66,49
+North,Masalas,1254.0,401.28,1
+South,Atta & Flour,33727.0,9727.5,21
+South,Biscuits,48225.0,12618.06,33
+South,Breads & Buns,53410.0,13755.07,34
+South,Cakes,57602.0,13917.77,36
+South,Chicken,43199.0,10359.91,26
+South,Chocolates,53446.0,13509.11,38
+South,Cookies,33238.0,7099.37,24
+South,Dals & Pulses,45032.0,10511.44,30
+South,Edible Oil & Ghee,46147.0,11722.83,36
+South,Eggs,31123.0,7692.97,18
+South,Fish,34477.0,7934.09,23
+South,Fresh Fruits,31195.0,7770.2,21
+South,Fresh Vegetables,39245.0,11013.68,24
+South,Health Drinks,56202.0,12235.67,40
+South,Masalas,53346.0,13216.43,36
+South,Mutton,39265.0,11172.7,27
+South,Noodles,41105.0,10337.14,27
+South,Organic Fruits,40598.0,11267.2,24
+South,Organic Staples,24214.0,7703.54,16
+South,Organic Vegetables,46479.0,12487.24,30
+South,Rice,29194.0,6692.6,20
+South,Soft Drinks,61217.0,13826.58,40
+South,Spices,30834.0,7549.9,19
+West,Atta & Flour,75453.0,15882.34,52
+West,Biscuits,81009.0,16590.62,54
+West,Breads & Buns,119463.0,32054.61,75
+West,Cakes,88910.0,22408.65,57
+West,Chicken,70279.0,16445.62,49
+West,Chocolates,80418.0,19869.57,52
+West,Cookies,104109.0,25579.22,72
+West,Dals & Pulses,73676.0,18351.64,49
+West,Edible Oil & Ghee,72367.0,17762.1,50
+West,Eggs,64074.0,17546.98,46
+West,Fish,73475.0,19212.05,50
+West,Fresh Fruits,71134.0,15453.38,49
+West,Fresh Vegetables,48049.0,11968.62,36
+West,Health Drinks,110528.0,30677.37,78
+West,Masalas,102163.0,23367.49,66
+West,Mutton,86935.0,21228.87,53
+West,Noodles,81152.0,22465.34,54
+West,Organic Fruits,73113.0,18871.44,48
+West,Organic Staples,63945.0,15553.8,44
+West,Organic Vegetables,79872.0,20021.07,48
+West,Rice,59301.0,14724.62,39
+West,Soft Drinks,132979.0,32819.89,86
+West,Spices,92808.0,23802.75,62
